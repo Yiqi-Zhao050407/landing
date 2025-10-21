@@ -48,7 +48,7 @@
 .logo img {
   width: 40px;
   height: 40px;
-  border-radius: 10px; /* ✅ 圆角方形 */
+  border-radius: 10px; 
   object-fit: cover;
 }
 .logo span {

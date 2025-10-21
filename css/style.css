@@ -10,7 +10,7 @@
 @import url("components/navbar.css");
 @import url("components/bottom-nav.css");
 
-/* 🌈 全局样式 */
+
 body {
   font-family: 'Lora', serif;
   font-size: 18px;
@@ -54,9 +54,7 @@ a:hover {
   color: #FF8B00;
 }
 
-/* ===========================
-   🔍 顶部搜索栏
-   =========================== */
+
 .web-header {
   position: sticky;
   top: 0;
@@ -110,13 +108,6 @@ a:hover {
 }
 
 
-
-
-
-
-/* ===========================
-   🌈 Footer
-   =========================== */
 footer {
   background: linear-gradient(135deg, #FF7B5A 0%, #FFA552 50%, #FFE29A 100%);
   color: white;
@@ -144,9 +135,7 @@ footer p {
   color: #FFF5D1;
   transform: translateY(-3px);
 }
-/* ===========================
-   💬 Map Popup Style
-   =========================== */
+
 #china-map {
   width: 100%;
   height: 600px;
@@ -154,7 +143,7 @@ footer p {
   box-shadow: 0 8px 25px rgba(255,123,90,0.1);
 }
 .map-popup {
-  display: none; /* 默认隐藏 */
+  display: none;
   position: fixed;
   top: 0;
   left: 0;

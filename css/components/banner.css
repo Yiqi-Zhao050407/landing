@@ -2,11 +2,10 @@
   position: relative;
   background-image:
     url('../../images/banner-bk.png'); 
-    /* 👉 红橙黄渐变 + 背景图 */
-  background-size: cover;       /* 自动适应宽高 */
-  background-position: center;  /* 居中对齐 */
+  background-size: cover;       
+  background-position: center;  
   background-repeat: no-repeat;
-  height:100vh;                 /* 高度：视窗的85% */
+  height:100vh;                 
   display: flex;
   align-items: center;
   justify-content: center;
@@ -14,16 +13,16 @@
   padding: 80px 20px;
   color: white;
 }
-/* 半透明叠层可读性增强 */
+
 .banner::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,0.0);  /* ✅ 可调暗度 */
+  background: rgba(0,0,0,0.0);  
   z-index: 1;
 }
 
-/* 内容在上层 */
+
 .banner .container {
   position: relative;
   z-index: 2;
