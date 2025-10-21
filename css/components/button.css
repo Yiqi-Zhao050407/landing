@@ -1,0 +1,29 @@
+.btn-blue {
+  background-color: #FF5A3C; /* 红橙主色 */
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(255,90,60,0.25);
+}
+
+.btn-blue:hover {
+  background-color: #FF8B00; /* 鼠标悬停橙黄 */
+  transform: translateY(-2px);
+}
+.btn-orange {
+  background-color: #FF7B5A;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(255,123,90,0.25);
+}
+.btn-orange:hover {
+  background-color: #FF8B00;
+  transform: translateY(-2px);
+}

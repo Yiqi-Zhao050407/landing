@@ -1,0 +1,16 @@
+.container {
+  width: 85%;              /* 内容宽度为页面宽度的85% */
+  max-width: 1100px;       /* 最大宽度限制 */
+  margin: 0 auto;          /* 水平居中 */
+  padding: 0 20px;         /* 左右留白 */
+  box-sizing: border-box;  /* 内边距不影响整体宽度 */
+  text-align: center;      /* 默认文本居中 */
+}
+
+/* ✅ 响应式：在手机和平板上更贴边显示 */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 0 10px;
+  }
+}

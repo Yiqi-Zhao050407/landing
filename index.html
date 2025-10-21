@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LongTrip · Découvrez la Chine en français</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marck+Script&family=Kalam:wght@500&family=Lora:wght@400;700&family=Poppins:wght@400;600&display=swap">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+
+    <header class="web-header">
+      <div class="container header-content">
+        <div class="logo">
+          <img src="images/logo.png" alt="LongTrip logo">
+          <span>LongTrip</span>
+        </div>
+        <div class="search-bar">
+          <input type="text" placeholder="Rechercher des destinations, services ou conseils...">
+          <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <a href="#" class="btn-blue login-btn">Se connecter</a>
+      </div>
+    </header>
+
+  
+    <div class="banner">
+      <div class="container">
+        <h1>Explorez la Chine avec LongTrip</h1>
+        <h2>Découvrez la culture locale authentique — en français 🇫🇷</h2>
+        <a href="#" class="btn-orange">Commencer maintenant</a>
+      </div>
+    </div>
+    
+    <div data-tf-live="01K838SV61ME2MMEXZQZCY1ZHF"></div><script src="//embed.typeform.com/next/embed.js"></script>
+
+    <div class="container" id="services">
+      <h2>Nos services principaux</h2>
+
+      <div class="cards">
+        <div class="card">
+          <img src="images/service1.png" alt="Partager otre idée">
+          <div>
+            <h3>Partager otre idée</h3>
+            <p>Voir ce que les autres disent des attractions par Long Trip</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/service3.png" alt="Service d'accompagnement 24h/24h">
+          <div>
+            <h3>Service d'accompagnement 24h/24h</h3>
+            <p>Notre personnel est toujours disponible pour vous aider avec tout</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/service2.png" alt="Un guide expérimente">
+          <div>
+            <h3>Un guide expérimente</h3>
+            <p>Nous travaillons avec des guides locaux expérimentés, prêts à vous offrir un service de qualité.</p>
+          </div>
+        </div>
+        <div class="card"> 
+          <h3>Autre services</h3>
+          <p>Nous découvrons plus de nouvelles fonctionnalités</p>
+        </div>
+      </div>
+    </div>
+    
+
+    <section id="planifiez" class="container">
+      <h2>✈️ Planifiez votre voyage</h2>
+      <p class="intro-text">Préparez votre aventure en Chine grâce à nos conseils pratiques et culturels.</p>
+
+      <div class="plan-cards">
+        <div class="plan-card">
+          <h3>Check-list avant le départ</h3>
+          <p>Tout ce qu’il faut préparer avant de partir : passeport, visa, assurance, adaptateur, VPN...</p>
+          <a href="#" class="btn-orange">Voir la liste</a>
+        </div>
+
+        <!-- Conseils de sécurité -->
+        <div class="plan-card">
+          <h3>Conseils de sécurité</h3>
+          <p>Voyagez en toute sérénité : apprenez les bons réflexes et les numéros utiles en cas d’urgence.</p>
+          <a href="#" class="btn-orange">En savoir plus</a>
+        </div>
+
+          <!-- Expressions chinoises -->
+        <div class="plan-card">
+          <h3>Top 10 des expressions chinoises à connaître</h3>
+          <p>Ni hao, xiexie, duibuqi... découvrez les phrases essentielles pour mieux communiquer !</p>
+          <a href="#" class="btn-orange">Découvrir</a>
+        </div>
+        <div class="plan-card">
+            <h3>Autre information</h3>
+            <a href="#" class="btn-orange">Découvrir</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="map-section" class="container">
+      <h2 style="text-align:center; color:#3B1F00; margin-top:60px;">Carte interactive de la Chine</h2>
+      <p style="text-align:center; color:#6B5B4E;">Zoomez, explorez et cliquez sur une région pour en savoir plus.</p>
+      <div id="china-map" style="width:100%;height:600px;margin-top:30px;border-radius:15px;box-shadow:0 8px 25px rgba(255,123,90,0.1);"></div>
+      <div id="map-popup" class="map-popup">
+        <div class="popup-content">
+          <img id="popup-image" src="" alt="Province Image">
+          <h3 id="popup-title"></h3>
+          <p id="popup-desc"></p>
+          <button id="popup-btn">Découvrir plus</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="popular-cities" class="container" style="margin-top:80px;">
+      <h2 style="text-align:center; color:#3B1F00;">Villes les plus populaires de Chine</h2>
+      <p style="text-align:center; color:#6B5B4E;">Découvrez les villes incontournables pour votre prochain voyage en Chine.</p>
+
+      <div class="city-grid">
+  
+        <div class="city-card">
+          <img src="images/beijing.jpg" alt="beijing">
+          <h3>Beijing</h3>
+          <p>Capitale de la Chine, riche en histoire impériale et en modernité vibrante.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+
+   
+        <div class="city-card">
+          <img src="images/shanghai.jpg" alt="Shanghai">
+          <h3>Shanghai</h3>
+          <p>Métropole internationale connue pour son horizon urbain et son dynamisme.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+
+        
+        <div class="city-card">
+          <img src="images/shenzhen.jpg" alt="Shenzhen">
+          <h3>Shenzhen</h3>
+          <p>Ville innovante du sud, symbole du développement technologique de la Chine.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+
+  
+        <div class="city-card">
+          <img src="images/hongkong.jpg" alt="Hong Kong">
+          <h3>Hong Kong</h3>
+          <p>Centre financier mondial mêlant culture chinoise et ambiance internationale.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+
+
+        <div class="city-card">
+          <img src="images/macau.jpg" alt="Macao">
+          <h3>Macao</h3>
+          <p>Ville au charme portugais, célèbre pour ses casinos et son patrimoine colonial.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+
+       
+        <div class="city-card">
+          <img src="images/chengdu.jpg" alt="Chengdu">
+          <h3>Chengdu</h3>
+          <p>Ville du panda géant et du piment, capitale culinaire de la Chine.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+
+       
+        <div class="city-card">
+          <img src="images/wuhan.jpg" alt="Wuhan">
+          <h3>Wuhan</h3>
+          <p>Grande ville du centre, au confluent du Yangtsé, pleine de vitalité moderne.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+
+
+        <div class="city-card">
+          <img src="images/suzhou.jpg" alt="Suzhou">
+          <h3>Suzhou</h3>
+          <p>“Venise de l’Orient”, célèbre pour ses jardins classiques et ses canaux paisibles.</p>
+          <a href="#" class="btn-orange">Découvrir plus</a>
+        </div>
+      
+        <div class="city-card">
+            
+            <h3>Autre ville</h3>
+            <p>Plus de villes à explorer</p>
+            <a href="#" class="btn-orange">Découvrir plus</a>
+          </div>
+        </div>
+      </section>
+    
+
+    <footer>
+      <div class="container">
+        <p>© 2025 LongTrip — Créé avec ❤️ pour les voyageurs francophones en Chine</p>
+
+        <div class="social-links">
+          <a href="https://weibo.com" target="_blank"><i class="fa-brands fa-weibo"></i></a>
+          <a href="https://www.tiktok.com" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </footer>
+
+
+    <div class="bottom-nav">
+      <div class="bottom-content">
+        <a href="#services" class="nav-item">
+          <i class="fa-solid fa-wrench"></i>
+          <span>Service</span>
+        </a>
+        <a href="#chat" class="nav-item center">
+          <div class="chat-btn">
+            <i class="fa-solid fa-comments"></i>
+          </div>
+          <span>Chat</span>
+        </a>
+        <a href="#annonce" class="nav-item">
+          <i class="fa-solid fa-bullhorn"></i>
+          <span>Annonce</span>
+        </a>
+      </div>
+    </div>
+   
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <script>
+      
+      const chart = echarts.init(document.getElementById('china-map'));
+
+      const provinceNamesFR = {
+        "Beijing": "Pékin",
+        "Shanghai": "Shanghai",
+        "Tianjin": "Tianjin",
+        "Chongqing": "Chongqing",
+        "Hebei": "Hebei",
+        "Henan": "Henan",
+        "Yunnan": "Yunnan",
+        "Liaoning": "Liaoning",
+        "Heilongjiang": "Heilongjiang",
+        "Hunan": "Hunan",
+        "Anhui": "Anhui",
+        "Shandong": "Shandong",
+        "Xinjiang": "Xinjiang",
+        "Jiangsu": "Jiangsu",
+        "Zhejiang": "Zhejiang",
+        "Jiangxi": "Jiangxi",
+        "Hubei": "Hubei",
+        "Guangxi": "Guangxi",
+        "Gansu": "Gansu",
+        "Shanxi": "Shanxi",
+        "Inner Mongolia": "Mongolie intérieure",
+        "Shaanxi": "Shaanxi",
+        "Jilin": "Jilin",
+        "Fujian": "Fujian",
+        "Guizhou": "Guizhou",
+        "Guangdong": "Guangdong",
+        "Qinghai": "Qinghai",
+        "Tibet": "Tibet",
+        "Sichuan": "Sichuan",
+        "Ningxia": "Ningxia",
+        "Hainan": "Hainan",
+        "Taiwan": "Taïwan",
+        "Hong Kong": "Hong Kong",
+        "Macau": "Macao"
+      };
+
+    
+      fetch('https://geo.datav.aliyun.com/areas_v3/bound/geojson?code=100000')
+        .then(res => res.json())
+        .then(chinaJson => {
+          echarts.registerMap('china', chinaJson);
+
+          const option = {
+            tooltip: {
+              trigger: 'item',
+              backgroundColor: 'rgba(255,255,255,0.95)',
+              borderColor: '#FF7B5A',
+              borderWidth: 1,
+              textStyle: { color: '#3B1F00', fontSize: 13 },
+              formatter: function (p) {
+                const nameFR = provinceNamesFR[p.name] || p.name;
+                return `<b>${nameFR}</b>`;
+              }
+            },
+            geo: {
+              map: 'china',
+              roam: true,           
+              zoom: 1.1,
+              scaleLimit: { min: 0.8, max: 5 },
+              itemStyle: {
+                areaColor: '#FFEAD2',
+                borderColor: '#FFF'
+              },
+              emphasis: {
+                areaColor: '#FFD9B3'
+              },
+              label: {
+                show: true,
+                color: '#3B1F00',
+                fontSize: 10,
+                formatter: function (p) {
+                  return provinceNamesFR[p.name] || p.name;
+                }
+              }
+            },
+            series: [
+              {
+                name: 'Point',
+                type: 'effectScatter',
+                coordinateSystem: 'geo',
+                zlevel: 2,
+                rippleEffect: { brushType: 'stroke' },
+                symbolSize: 10,
+                data: [
+                  {
+                    name: 'Pékin',
+                    value: [116.4074, 39.9042, 10], 
+                    itemStyle: { color: '#FF7B5A' }
+                  }
+                ],
+                label: {
+                  show: true,
+                  formatter: '{b}',
+                  color: '#FF7B5A',
+                  fontWeight: 'bold',
+                  position: 'right'
+                }
+              }
+            ]
+          };
+
+          chart.setOption(option);
+
+      
+          chart.on('click', function (params) {
+            const nameFR = provinceNamesFR[params.name] || params.name;
+            alert('Vous avez cliqué sur : ' + nameFR);
+          });
+        });
+
+      popup.addEventListener('click', e => {
+        if (e.target === popup) popup.classList.remove('active');
+      });
+    </script>
+  </body>
+</html>

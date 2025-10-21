@@ -1,0 +1,48 @@
+.banner {
+  position: relative;
+  background-image:
+    url('../../images/banner-bk.png'); 
+    /* 👉 红橙黄渐变 + 背景图 */
+  background-size: cover;       /* 自动适应宽高 */
+  background-position: center;  /* 居中对齐 */
+  background-repeat: no-repeat;
+  height:100vh;                 /* 高度：视窗的85% */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  color: white;
+}
+/* 半透明叠层可读性增强 */
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.0);  /* ✅ 可调暗度 */
+  z-index: 1;
+}
+
+/* 内容在上层 */
+.banner .container {
+  position: relative;
+  z-index: 2;
+}
+
+.banner h1 {
+  font-size: 52px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  color: white;
+}
+
+.banner h2 {
+  font-size: 26px;
+  font-weight: bold;
+  font-weight: 300;
+  opacity: 0.95;
+  margin-bottom: 40px;
+  color: white
+}
+

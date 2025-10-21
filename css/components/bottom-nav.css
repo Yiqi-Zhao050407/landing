@@ -1,0 +1,76 @@
+/* ===========================
+   📎 Bottom Navbar – Soft white glass style
+   =========================== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background: rgba(255, 255, 255, 0.7); /* ✅ 半透明白底 */
+  backdrop-filter: blur(10px);           /* ✅ 毛玻璃模糊 */
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+  font-family: 'Poppins', sans-serif;
+}
+
+.bottom-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+}
+
+/* 每个按钮项 */
+.nav-item {
+  color: #3B1F00; /* 与正文深棕色呼应 */
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  position: relative;
+  flex: 1;
+}
+
+/* 图标 */
+.nav-item i {
+  font-size: 20px;
+  margin-bottom: 5px;
+  opacity: 0.85;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover 效果 */
+.nav-item:hover {
+  color: #FF7B5A; /* 暖橙色呼应主色 */
+}
+.nav-item:hover i {
+  color: #FF7B5A;
+  transform: translateY(-2px);
+}
+
+/* 竖线分隔 */
+.nav-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 25%;
+  height: 50%;
+  width: 1px;
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+/* 文字 */
+.nav-item span {
+  letter-spacing: 0.3px;
+}
+
+/* 页面底部留白，防止内容被遮挡 */
+body {
+  padding-bottom: 90px !important;
+}
