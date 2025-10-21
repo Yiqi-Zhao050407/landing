@@ -231,125 +231,36 @@
       </div>
     </div>
    
-    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <div id="china-map" style="width: 100%; height: 500px; margin: 40px 0; border-radius: 12px;"></div>
+
     <script>
-      
-      const chart = echarts.init(document.getElementById('china-map'));
+     
+      const map = L.map('china-map').setView([35.8617, 104.1954], 4);
 
-      const provinceNamesFR = {
-        "Beijing": "Pékin",
-        "Shanghai": "Shanghai",
-        "Tianjin": "Tianjin",
-        "Chongqing": "Chongqing",
-        "Hebei": "Hebei",
-        "Henan": "Henan",
-        "Yunnan": "Yunnan",
-        "Liaoning": "Liaoning",
-        "Heilongjiang": "Heilongjiang",
-        "Hunan": "Hunan",
-        "Anhui": "Anhui",
-        "Shandong": "Shandong",
-        "Xinjiang": "Xinjiang",
-        "Jiangsu": "Jiangsu",
-        "Zhejiang": "Zhejiang",
-        "Jiangxi": "Jiangxi",
-        "Hubei": "Hubei",
-        "Guangxi": "Guangxi",
-        "Gansu": "Gansu",
-        "Shanxi": "Shanxi",
-        "Inner Mongolia": "Mongolie intérieure",
-        "Shaanxi": "Shaanxi",
-        "Jilin": "Jilin",
-        "Fujian": "Fujian",
-        "Guizhou": "Guizhou",
-        "Guangdong": "Guangdong",
-        "Qinghai": "Qinghai",
-        "Tibet": "Tibet",
-        "Sichuan": "Sichuan",
-        "Ningxia": "Ningxia",
-        "Hainan": "Hainan",
-        "Taiwan": "Taïwan",
-        "Hong Kong": "Hong Kong",
-        "Macau": "Macao"
-      };
+      const Gaode = L.tileLayer(
+        'https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&size=1&style=8&x={x}&y={y}&z={z}',
+        {
+          attribution: '© 高德地图',
+          maxZoom: 18
+        }
+      ).addTo(map);
 
-    
-      fetch('https://geo.datav.aliyun.com/areas_v3/bound/geojson?code=100000')
-        .then(res => res.json())
-        .then(chinaJson => {
-          echarts.registerMap('china', chinaJson);
+      const beijing = L.marker([39.9042, 116.4074])
+        .addTo(map)
+        .bindPopup("<b>北京</b><br>Capitale de la Chine");
 
-          const option = {
-            tooltip: {
-              trigger: 'item',
-              backgroundColor: 'rgba(255,255,255,0.95)',
-              borderColor: '#FF7B5A',
-              borderWidth: 1,
-              textStyle: { color: '#3B1F00', fontSize: 13 },
-              formatter: function (p) {
-                const nameFR = provinceNamesFR[p.name] || p.name;
-                return `<b>${nameFR}</b>`;
-              }
-            },
-            geo: {
-              map: 'china',
-              roam: true,           
-              zoom: 1.1,
-              scaleLimit: { min: 0.8, max: 5 },
-              itemStyle: {
-                areaColor: '#FFEAD2',
-                borderColor: '#FFF'
-              },
-              emphasis: {
-                areaColor: '#FFD9B3'
-              },
-              label: {
-                show: true,
-                color: '#3B1F00',
-                fontSize: 10,
-                formatter: function (p) {
-                  return provinceNamesFR[p.name] || p.name;
-                }
-              }
-            },
-            series: [
-              {
-                name: 'Point',
-                type: 'effectScatter',
-                coordinateSystem: 'geo',
-                zlevel: 2,
-                rippleEffect: { brushType: 'stroke' },
-                symbolSize: 10,
-                data: [
-                  {
-                    name: 'Pékin',
-                    value: [116.4074, 39.9042, 10], 
-                    itemStyle: { color: '#FF7B5A' }
-                  }
-                ],
-                label: {
-                  show: true,
-                  formatter: '{b}',
-                  color: '#FF7B5A',
-                  fontWeight: 'bold',
-                  position: 'right'
-                }
-              }
-            ]
-          };
-
-          chart.setOption(option);
-
-      
-          chart.on('click', function (params) {
-            const nameFR = provinceNamesFR[params.name] || params.name;
-            alert('Vous avez cliqué sur : ' + nameFR);
-          });
-        });
-
-      popup.addEventListener('click', e => {
-        if (e.target === popup) popup.classList.remove('active');
+      map.on('click', function(e) {
+        alert(`Coordonnées : ${e.latlng.lat.toFixed(2)}, ${e.latlng.lng.toFixed(2)}`);
       });
     </script>
+        
   </body>
 </html>
